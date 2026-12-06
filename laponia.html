@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laponia - Suecia</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <header class="header">
+    <div class="logo">
+      <span class="logo-title">Suecia</span>
+      <span class="logo-sub">Naturaleza, cultura y más</span>
+    </div>
+
+    <nav class="nav-menu" aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li class="has-submenu">
+          <a href="destinos.html" aria-haspopup="true" aria-expanded="false">Destinos</a>
+          <ul class="submenu">
+            <li><a href="estocolmo.html">Estocolmo</a></li>
+            <li><a href="gotemburgo.html">Gotemburgo</a></li>
+            <li><a href="laponia.html">Laponia</a></li>
+            <li><a href="malmo.html">Malmö</a></li>
+          </ul>
+        </li>
+        <li><a href="index.html#que-hacer">Qué hacer</a></li>
+        <li><a href="index.html#informacion">Información</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button class="btn-search" aria-label="Buscar en el sitio">🔍</button>
+      <a href="index.html#contacto" class="btn-primary">Planifica tu viaje</a>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+
+    <a href="destinos.html" class="back-link">&larr; Volver a destinos</a>
+
+    <section class="detail-header">
+      <h1>Laponia</h1>
+      <p>La magia del norte: auroras boreales, renos y naturaleza salvaje.</p>
+    </section>
+
+    <img src="img/ciudad/laponia-ciudad.jpg" class="detail-hero-img" alt="Paisaje nevado de Laponia bajo un cielo con aurora boreal">
+    
+    <section class="actividades">
+      <h2>Qué hacer en Laponia</h2>
+
+      <ul class="list-cards list-cards--small">
+
+        <li class="list-card">
+          <img src="img/laponia/aurora-lapo.jpg" class="list-card-img list-card-img--small" alt="Aurora boreal sobre un paisaje nevado">
+          <div class="list-card-content">
+            <h3>Auroras boreales</h3>
+            <p>Luces de colores en el cielo del norte durante el invierno.</p>
+          </div>
+        </li>
+
+        <li class="list-card">
+          <img src="img/laponia/paseo-lapo.jpg" class="list-card-img list-card-img--small" alt="Trineo de renos en un bosque nevado">
+          <div class="list-card-content">
+            <h3>Paseo en trineo</h3>
+            <p>Recorridos en trineo tirado por perros o renos entre bosques nevados.</p>
+          </div>
+        </li>
+
+        <li class="list-card">
+          <img src="img/laponia/hotelhielo-lapo.jpg" class="list-card-img list-card-img--small" alt="Habitación esculpida en hielo del Hotel de Hielo">
+          <div class="list-card-content">
+            <h3>Hotel de Hielo</h3>
+            <p>Un hotel que se construye cada año con hielo y nieve en Jukkasjärvi.</p>
+          </div>
+        </li>
+
+        <li class="list-card">
+          <img src="img/laponia/sami-lapo.jpg" class="list-card-img list-card-img--small" alt="Campamento tradicional del pueblo sami">
+          <div class="list-card-content">
+            <h3>Cultura sami</h3>
+            <p>Conoce las tradiciones del pueblo indígena que vive en el norte.</p>
+          </div>
+        </li>
+
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Portal Turístico de Suecia. Proyecto de programacion web.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

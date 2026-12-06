@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suecia - Naturaleza, cultura y más</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- Banner superior -->
+  <header class="header">
+    <div class="logo">
+      <span class="logo-title">Suecia</span>
+      <span class="logo-sub">Naturaleza, cultura y más</span>
+    </div>
+
+    <nav class="nav-menu" aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html" class="active" aria-current="page">Inicio</a></li>
+
+        <li class="has-submenu">
+          <a href="destinos.html" aria-haspopup="true" aria-expanded="false">Destinos</a>
+          <ul class="submenu">
+            <li><a href="estocolmo.html">Estocolmo</a></li>
+            <li><a href="gotemburgo.html">Gotemburgo</a></li>
+            <li><a href="laponia.html">Laponia</a></li>
+            <li><a href="malmo.html">Malmö</a></li>
+          </ul>
+        </li>
+        <li><a href="#que-hacer">Qué hacer</a></li>
+        <li><a href="#informacion">Información</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button class="btn-search" aria-label="Buscar en el sitio">🔍</button>
+      <a href="#contacto" class="btn-primary">Planifica tu viaje</a>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+
+    <section class="hero">
+      <div class="hero-text">
+        <p class="tagline">BIENVENIDO A SUECIA</p>
+        <p id="saludo" class="saludo">Que tal va todo?!</p>
+        <h1>Un pais de paisajes unicos y ciudades increibles</h1>
+        <p>Desde sus bosques y lagos hasta sus vibrantes ciudades, Suecia te invita a vivir experiencias inolvidables.</p>
+        <a href="#destinos" class="btn-dark">Descubre Suecia &rarr;</a>
+      </div>
+      <div class="hero-img">
+        <div class="slider" role="region" aria-label="Imágenes de destinos de Suecia">
+
+          <div class="slider-pista">
+            <img src="img/ciudad/estocolmo-ciudad.jpg" class="slide img-placeholder" alt="Vista de Estocolmo con edificios junto al agua">
+            <img src="img/ciudad/gotemburgo-ciudad.jpg" class="slide img-placeholder" alt="Vista de la costa de Gotemburgo">
+            <img src="img/ciudad/laponia-ciudad.jpg" class="slide img-placeholder" alt="Aurora boreal sobre el paisaje nevado de Laponia">
+            <img src="img/ciudad/malmo-ciudad.jpg" class="slide img-placeholder" alt="Vista del paseo marítimo de Malmö">
+          </div>
+
+          <div class="slider-controles">
+            <button type="button" class="punto activo" aria-label="Ir a la imagen 1" aria-current="true"></button>
+            <button type="button" class="punto" aria-label="Ir a la imagen 2"></button>
+            <button type="button" class="punto" aria-label="Ir a la imagen 3"></button>
+            <button type="button" class="punto" aria-label="Ir a la imagen 4"></button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Destinos de cada ciudad -->
+     <section id="destinos" class="destinos">
+      <h2>Destinos destacados</h2>
+      <p class="section-sub">Lugares que no puedes dejar de conocer</p>
+
+      <div class="grid-cards">
+      <article class="card">
+        
+    <img src="img/Estocolmo/museo-esto.jpg" class="card-img" alt="Vista de Estocolmo con edificios junto al agua">
+    <h3>Estocolmo</h3>
+    <p>Una capital moderna y llena de historia, construida sobre el agua.</p>
+    <a href="estocolmo.html" class="link-more" aria-label="Ver más sobre Estocolmo">Ver más &rarr;</a>
+  </article>
+
+  <article class="card">
+    <img src="img/gotemburgo/barrio-gotem.jpg" class="card-img" alt="Vista de la costa de Gotemburgo">
+    <h3>Gotemburgo</h3>
+    <p>Playas, cultura y una gran oferta gastronómica.</p>
+    <a href="gotemburgo.html" class="link-more" aria-label="Ver más sobre Gotemburgo">Ver más &rarr;</a>
+  </article>
+
+  <article class="card">
+    <img src="img/laponia/paseo-lapo.jpg" class="card-img" alt="Aurora boreal sobre el paisaje nevado de Laponia">
+    <h3>Laponia</h3>
+    <p>La magia del norte: auroras boreales, renos y naturaleza salvaje.</p>
+    <a href="laponia.html" class="link-more" aria-label="Ver más sobre Laponia">Ver más &rarr;</a>
+  </article>
+
+  <article class="card">
+    <img src="img/malmo/castillo-malmo.jpg" class="card-img" alt="Vista del paseo marítimo de Malmö">
+    <h3>Malmö</h3>
+    <p>Diseño, innovación y un ambiente cosmopolita junto al mar.</p>
+    <a href="malmo.html" class="link-more" aria-label="Ver más sobre Malmö">Ver más &rarr;</a>
+  </article>
+  </div>
+    </section>
+
+    <!-- Apartado  "por que visitar" -->
+    <section class="caracteristicas">
+      <h2>¿Por que visitar Suecia?</h2>
+      <p class="section-sub">Una mezcla perfecta de naturaleza, cultura y calidad de vida.</p>
+
+      <div class="grid-features">
+        <div class="feature-item">
+          <div class="icon" aria-hidden="true">🍃</div>
+          <h3>Naturaleza unica</h3>
+          <p>Bosques, lagos y paisajes impresionantes.</p>
+        </div>
+
+        <div class="feature-item">
+          <div class="icon" aria-hidden="true">🏛️</div>
+          <h3>Rica cultura</h3>
+          <p>Historia, diseño y tradiciones vibrantes.</p>
+        </div>
+
+        <div class="feature-item">
+          <div class="icon" aria-hidden="true">🏙️</div>
+          <h3>Ciudades seguras</h3>
+          <p>Modernas, limpias y amigables.</p>
+        </div>
+
+        <div class="feature-item">
+          <div class="icon" aria-hidden="true">😊</div>
+          <h3>Gente acogedora</h3>
+          <p>Un pueblo que te hara sentir en casa.</p>
+        </div>
+      </div>
+    </section>
+
+        <!-- Que hacer -->
+    <section id="que-hacer" class="destinos">
+      <h2>Qué hacer en Suecia</h2>
+      <p class="section-sub">Experiencias para todos los gustos.</p>
+
+      <div class="grid-features">
+        <div class="feature-item">
+          <div class="icon" aria-hidden="true">🌌</div>
+          <h3>Ver auroras boreales</h3>
+          <p>En el norte, durante el invierno, el cielo se llena de colores.</p>
+        </div>
+
+        <div class="feature-item">
+          <div class="icon" aria-hidden="true">⛵</div>
+          <h3>Navegar entre islas</h3>
+          <p>Recorre el archipiélago de Estocolmo en barco.</p>
+        </div>
+
+        <div class="feature-item">
+          <div class="icon" aria-hidden="true">🖼️</div>
+          <h3>Visitar museos</h3>
+          <p>Historia, diseño y arte en las principales ciudades.</p>
+        </div>
+
+        <div class="feature-item">
+          <div class="icon" aria-hidden="true">🍽️</div>
+          <h3>Probar la comida local</h3>
+          <p>Desde las famosas albóndigas hasta los dulces tradicionales.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Informacion -->
+    <section id="informacion" class="caracteristicas">
+      <h2>Información útil</h2>
+      <p class="section-sub">Lo básico para preparar tu viaje.</p>
+
+      <div class="grid-features">
+        <div class="feature-item">
+          <div class="icon" aria-hidden="true">🗓️</div>
+          <h3>Mejor época</h3>
+          <p>El verano es ideal para disfrutar días largos; el invierno, para ver auroras.</p>
+        </div>
+
+        <div class="feature-item">
+          <div class="icon" aria-hidden="true">💳</div>
+          <h3>Moneda</h3>
+          <p>Se usa la corona sueca (SEK) y casi todo se puede pagar con tarjeta.</p>
+        </div>
+
+        <div class="feature-item">
+          <div class="icon" aria-hidden="true">🗣️</div>
+          <h3>Idioma</h3>
+          <p>Se habla sueco, y mucha gente también habla inglés.</p>
+        </div>
+
+        <div class="feature-item">
+          <div class="icon" aria-hidden="true">🚆</div>
+          <h3>Transporte</h3>
+          <p>Trenes y buses conectan las principales ciudades.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Banner final -->
+    <section class="banner-cta">
+      <div class="banner-content">
+        <h2>Tu aventura en Suecia empieza aqui</h2>
+        <p>Explora, descubre y vive todo lo que este increible pais tiene para ofrecer.</p>
+        <a href="#contacto" class="btn-dark">Planifica tu viaje &rarr;</a>
+      </div>
+      <div class="banner-img">
+        <img src="img/suecia-banner2.jpg" class="img-placeholder" alt="Paisaje nórdico al amanecer">
+      </div>
+    </section>
+    
+    <!-- Contacto -->
+    <section id="contacto" class="destinos">
+      <h2>Contacto</h2>
+      <p class="section-sub">¿Tienes dudas o quieres planificar tu viaje? Escríbenos.</p>
+      <p><a href="mailto:contacto@portalsuecia.com" class="link-more">contacto@portalsuecia.com</a></p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Portal Turistico de Suecia. Proyecto de programacion web.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
